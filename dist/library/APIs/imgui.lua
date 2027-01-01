@@ -315,8 +315,8 @@ function imgui.end_window() end
 ---[View documents](https://cursey.github.io/reframework-book/api/imgui.html#imguibegin_child_windowsize-border-flags)
 ---
 ---@param name string
----@param size_obj Vector2f|number[]|Vector3f|Vector4f
----@param border_obj boolean
+---@param size_obj? Vector2f|number[]|Vector3f|Vector4f
+---@param border_obj? boolean
 ---@param flags? integer `ImGuiWindowFlags`
 ---@return boolean
 function imgui.begin_child_window(name, size_obj, border_obj, flags) end
